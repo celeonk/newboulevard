@@ -1,0 +1,143 @@
+@media (max-width: 1024px) {
+  .header__nav {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 15px;
+  }
+
+  .header__nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .cards__list_item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    text-align: center;
+  }
+
+  .cards__list_item-img {
+    display: flex;
+    justify-content: center;
+  }
+
+  .banner__desc-title {
+    text-align: center;
+  }
+
+  .phone__cards-list {
+    /* display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .footer__nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .header__nav {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center;
+    gap: 10px; */
+    justify-content: space-evenly;
+  }
+
+  .header__nav-list {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+  }
+
+  .banner__desc-title {
+    text-align: center;
+    font-size: 50px;
+  }
+
+  .cards__list_item-text1,
+  .cards__list_item-text2,
+  .cards__list_item-text3 {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .phone__cards-list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .cards__list_item-img {
+    display: flex;
+    justify-content: center;
+    width: 250px;
+  }
+
+  .phone__cards-container img {
+    max-width: 200px;
+    margin: 0 auto;
+  }
+
+  .footer__nav {
+    display: flex;
+    flex-direction: column;
+    
+   
+    
+  }
+
+  .footer__nav-list {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+
+  .header__nav-logo img,
+  .footer__nav-logo img {
+    max-width: 100px;
+  }
+
+  .cards__list_item-img {
+    display: flex;
+    justify-content: center;
+    width: 250px;
+  }
+
+  .phone__name {
+    font-size: 16px;
+  }
+
+  .phone__price {
+    font-size: 14px;
+  }
+
+  .view__link {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .phone__cards-list {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  
+}
